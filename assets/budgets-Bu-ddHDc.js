@@ -1,0 +1,1 @@
+import{t as e}from"./Budgets-BHcpJu3S.js";var t=e;export{t as component};

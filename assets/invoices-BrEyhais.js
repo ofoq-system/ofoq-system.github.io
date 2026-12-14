@@ -1,0 +1,1 @@
+import{t as e}from"./Invoices-BbZhJWgK.js";var t=e;export{t as component};

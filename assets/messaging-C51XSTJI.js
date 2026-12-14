@@ -1,1 +1,0 @@
-import{i as e}from"./Messaging-CGXvNJPK.js";import{Zt as t}from"./index-DD-Jaka8.js";var n=t(),r=()=>(0,n.jsx)(e,{});export{r as component};

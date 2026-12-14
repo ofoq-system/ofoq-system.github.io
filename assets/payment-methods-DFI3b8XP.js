@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentMethodsConfig-BMs2IpyC.js";var t=e;export{t as component};
