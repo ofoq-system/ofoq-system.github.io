@@ -1,1 +1,0 @@
-import e from"./FinancialRatios-HG8-f6Lh.js";var t=e;export{t as component};

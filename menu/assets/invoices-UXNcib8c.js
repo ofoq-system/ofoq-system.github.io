@@ -1,0 +1,1 @@
+import{t as e}from"./Invoices-8Sk-rpkQ.js";var t=e;export{t as component};

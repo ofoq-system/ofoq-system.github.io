@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentScheduling-ClAItE9x.js";var t=e;export{t as component};

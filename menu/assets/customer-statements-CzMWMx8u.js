@@ -1,1 +1,0 @@
-import e from"./CustomerStatements-B0RTZ_J8.js";var t=e;export{t as component};

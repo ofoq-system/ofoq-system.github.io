@@ -1,0 +1,1 @@
+import{t as e}from"./Cheques-Bhv13tNB.js";var t=e;export{t as component};

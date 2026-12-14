@@ -1,0 +1,1 @@
+import e from"./CustomerStatements-C_Vye8rE.js";var t=e;export{t as component};

@@ -1,0 +1,1 @@
+import e from"./CustomerStatements-BIcPGLJw.js";var t=e;export{t as component};

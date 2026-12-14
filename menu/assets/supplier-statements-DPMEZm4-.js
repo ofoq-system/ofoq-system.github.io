@@ -1,1 +1,0 @@
-import e from"./SupplierStatements-v2Xi2ku6.js";var t=e;export{t as component};

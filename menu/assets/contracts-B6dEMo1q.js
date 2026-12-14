@@ -1,0 +1,1 @@
+import{t as e}from"./ContractsHub-44QNIXfc.js";var t=e;export{t as component};
