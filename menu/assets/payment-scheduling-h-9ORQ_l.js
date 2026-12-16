@@ -1,1 +1,0 @@
-import{t as e}from"./PaymentScheduling-DrYs_3NM.js";var t=e;export{t as component};

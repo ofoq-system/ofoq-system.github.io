@@ -1,0 +1,1 @@
+import e from"./FinancialRatios-AC001KPL.js";var t=e;export{t as component};

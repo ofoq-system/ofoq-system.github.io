@@ -1,1 +1,0 @@
-import e from"./FinancialRatios-BWc0m54l.js";var t=e;export{t as component};

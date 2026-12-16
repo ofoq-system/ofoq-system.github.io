@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentMethodsConfig-CF079np6.js";var t=e;export{t as component};

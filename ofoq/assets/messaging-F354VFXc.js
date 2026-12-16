@@ -1,0 +1,1 @@
+import{i as e}from"./Messaging-C0ounOEy.js";import{n as t}from"./createLucideIcon-C4YuApks.js";var n=t(),r=()=>(0,n.jsx)(e,{});export{r as component};

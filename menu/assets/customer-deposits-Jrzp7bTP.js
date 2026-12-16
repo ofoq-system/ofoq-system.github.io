@@ -1,0 +1,1 @@
+import e from"./CustomerDeposits-HBeoBcTa.js";var t=e;export{t as component};

@@ -1,1 +1,0 @@
-import e from"./Payroll-yc_6UI4o.js";var t=e;export{t as component};

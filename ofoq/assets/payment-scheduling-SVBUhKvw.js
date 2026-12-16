@@ -1,0 +1,1 @@
+import{t as e}from"./PaymentScheduling-CVmet3NK.js";var t=e;export{t as component};

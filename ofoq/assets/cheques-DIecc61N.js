@@ -1,1 +1,0 @@
-import{t as e}from"./Cheques-BD-wh4Mv.js";var t=e;export{t as component};
