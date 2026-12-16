@@ -1,0 +1,1 @@
+import{t as e}from"./Cheques-Sg5xkFzf.js";var t=e;export{t as component};

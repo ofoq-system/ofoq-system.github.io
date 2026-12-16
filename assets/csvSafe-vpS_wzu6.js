@@ -1,0 +1,2 @@
+var e=/^[=+\-@\t\r]|^[\u0000-\u001f]/;function t(t){if(t==null)return`""`;if(typeof t==`number`)return`"${Number.isFinite(t)?String(t):``}"`;let n=String(t);return e.test(n)&&(n=`'`+n),`"${n.replace(/"/g,`""`)}"`}function n(e){return e.map(t).join(`,`)}function r(e,t){let r=e.map(n);return t&&t.length&&r.unshift(n(t)),r.join(`
+`)}export{r as n,n as t};

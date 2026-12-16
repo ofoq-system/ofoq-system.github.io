@@ -1,1 +1,0 @@
-import e from"./IncomeStatement-C9PTatvD.js";var t=e;export{t as component};
